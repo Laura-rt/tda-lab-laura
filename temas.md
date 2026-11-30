@@ -32,3 +32,8 @@ Ada Lovelace fue una matemática británica del siglo XIX, hija del poeta Lord B
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/553a66a9-5d25-46f8-a901-6e34eec0e761" />
 
+
+## 30/11·Voyager 1
+
+
+
