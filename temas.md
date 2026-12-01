@@ -45,14 +45,13 @@ La Voyager 1 es una nave que lanzó la NASA el 5 de septiembre de 1977 para estu
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 
-https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image
+
 
 
 **Mi Disco de Oro 2026**
-
-- **Lo que pondría:** una foto de una ciudad llena de gente, la canción "Blinding Lights" de The Weeknd y la frase "nunca dejéis de preguntar".
-- **En qué idioma:** en español, inglés y con dibujos.
-- **En qué formato:** en un disco de oro y también en un USB resistente.
+- **Lo que pondría:** una foto con mis amigos, la canción "Ave María" de David Bisbal y la frase "nunca dejéis de preguntar".
+- **En qué idioma:** en español o ingles.
+- **En qué formato:** en un disco de oro o también en un USB.
 
 
 
