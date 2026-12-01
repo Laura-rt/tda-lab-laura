@@ -35,7 +35,7 @@ Ada Lovelace fue una matemática británica del siglo XIX, hija del poeta Lord B
 
 ## 30/11·Voyager 1
 
-La Voyager 1 es una nave que lanzó la NASA el 5 de septiembre de 1977 para estudiar Júpiter y Saturno, y que después siguió alejándose sin parar. Es noticia estos días porque ha llegado a un día-luz de la Tierra, es decir, que una señal de radio tarda 24 horas en llegarnos. Ningún objeto hecho por personas había llegado tan lejos. A mí lo que más me llama la atención es el Disco de Oro que lleva dentro, con sonidos y saludos de la Tierra por si alguien lo encuentra. Lo he leído en [Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1).
+La Voyager 1 es una nave que lanzó la NASA el 5 de septiembre de 1977 para estudiar Júpiter y Saturno, y que después siguió alejándose sin parar. Es noticia estos días porque ha llegado a un día-luz de la Tierra, es decir, que una señal de radio tarda 24 horas en llegarnos. Ningún objeto hecho por personas había llegado tan lejos. A mí lo que más me llama la atención es el Disco de Oro que lleva dentro, con sonidos y saludos de la Tierra por si alguien lo encuentra.
 
 | Dato | Voyager 1 |
 |---|---|
@@ -45,8 +45,8 @@ La Voyager 1 es una nave que lanzó la NASA el 5 de septiembre de 1977 para estu
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 
-![La nave Voyager 1](capturas/voyager.jpg){: width="300"}
-*La sonda Voyager 1 en el espacio. Imagen: NASA/JPL-Caltech, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png)*
+https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image
+
 
 **Mi Disco de Oro 2026**
 
