@@ -45,7 +45,7 @@ La Voyager 1 es una nave que lanzó la NASA el 5 de septiembre de 1977 para estu
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 
-<img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/6a20af2c-4279-4b11-90b8-7584171d6537" />
+<img width="660" height="660" alt="image" src="https://github.com/user-attachments/assets/6a20af2c-4279-4b11-90b8-7584171d6537" />
 
 
 **Mi Disco de Oro 2026**
